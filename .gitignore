@@ -29,4 +29,13 @@ Content/LevelPrototyping/*
 Content/ThirdPerson/*
 
 #VariantCombat
-Content/VariantCombat/*
+Content/Variant_Combat/*
+
+#Character
+Content/Characters/*
+
+#input
+Content/Input/*
+
+#Developers
+Content/Developers/*
