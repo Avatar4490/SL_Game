@@ -1,0 +1,24 @@
+Binaries
+DerivedDataCache
+Intermediate
+Saved
+.vscode
+.vs
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+
+#Starter Content
+Content/StarterContent/*
+
+#Cemetery
+Content/Cemetery/*
+
+#Gothic interior
+Content/Gothic_Interior/*
+
